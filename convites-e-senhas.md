@@ -8,9 +8,9 @@ Para vender ou validar um sistema, alguém precisa testar. Um link aberto circul
 
 ## A resposta
 
-Um módulo de acesso com duas portas: a equipe entra com senha, e o convidado entra com um passe que tem prazo e número limitado de pessoas.
+Um módulo de acesso com duas portas: o responsável entra com senha, e o convidado entra com um passe que tem prazo e número limitado de pessoas.
 
-![Tela do convite de degustação](telas/convite.png)
+![Tela do convite](telas/convite-modulo.png)
 
 ## O caminho do convidado
 
@@ -22,13 +22,25 @@ flowchart LR
     D --> E[O prazo termina e o acesso fecha]
 ```
 
+## O painel do responsável
+
+Cria o convite, copia o link, vê quem ativou e encerra quando quiser.
+
+![Painel de convites](telas/convites-painel.png)
+
+## Um módulo, vários sistemas
+
+O módulo nasceu em um projeto de consultório odontológico e virou uma base comum. Para levá-lo a outro sistema, mudam a configuração (nome, cores, textos e prazos) e a demonstração. As regras de acesso continuam as mesmas. O segundo uso já está montado: a gestão condominial.
+
+A demonstração também é planejada: o convidado recebe uma amostra, e o conteúdo completo nem chega a ser publicado nela.
+
 ## Ganhos prováveis
 
 São ganhos esperados pelo desenho da solução. Ainda não foram medidos em operação.
 
 - **Controle:** o responsável sabe quem ativou, quando e até que dia.
 - **Menos esforço:** o acesso termina sozinho, sem precisar lembrar de cancelar.
-- **Contato autorizado:** quem testa aceita, de forma clara, ser procurado depois.
+- **Reaproveitamento:** cada novo sistema começa com o acesso resolvido.
 - **Exposição menor:** a demonstração não chega perto dos dados reais.
 
 ## Privacidade no desenho
@@ -36,19 +48,15 @@ São ganhos esperados pelo desenho da solução. Ainda não foram medidos em ope
 | Princípio da LGPD (art. 6º) | Aplicação no projeto |
 | --- | --- |
 | Finalidade | Os termos explicam para que servem os dados do convidado |
-| Necessidade | O cadastro pede só nome e contato |
+| Necessidade | O cadastro pede só nome e telefone |
 | Transparência | Termos em linguagem simples, antes da ativação |
 | Segurança | Prazo e limite são conferidos no servidor, não na tela |
 
-Os contatos têm prazo para ser apagados, e o responsável pode apagar um contato a pedido da pessoa.
-
-## Pensado para se repetir
-
-O módulo nasceu no projeto do consultório odontológico. O próximo passo é separá-lo como base comum, em que mudam só o nome, os textos e os prazos, para uso em outros sistemas.
+Receber contato comercial é uma escolha separada: quem não aceita testa do mesmo jeito. Os contatos têm prazo para ser apagados, e o responsável pode apagar antes, a pedido da pessoa.
 
 ## Situação
 
-Em funcionamento para demonstração, em hospedagem de plano gratuito. Antes do uso em escala faltam contas individuais para a equipe e revisão jurídica dos termos.
+Protótipo funcional, com 20 testes automáticos aprovados em 26/12/2026. A versão reutilizável foi testada em ambiente local e ainda não está em operação. Antes do uso em escala faltam contas individuais para a equipe e revisão jurídica dos termos.
 
 O código e os detalhes de segurança são reservados.
 
