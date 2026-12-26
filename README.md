@@ -4,8 +4,8 @@ Transformo rotinas que dependem da memória das pessoas em processos claros, com
 
 | Projeto | O que resolve | Vídeo |
 | --- | --- | --- |
-| [Gestão condominial](gestao-condominial.md) | Mantém o prédio funcionando quando muda o síndico, falta o porteiro ou surge uma emergência | [Assistir](videos/condominio.mp4) |
-| [Consultório odontológico](consultorio-odontologico.md) | Reúne em um só lugar o atendimento, a agenda e a gestão do consultório | [Assistir](videos/odonto.mp4) |
+| [Gestão condominial](gestao-condominial.md) | Mantém o prédio funcionando quando muda o síndico, falta o porteiro ou surge uma emergência | [Assistir](gestao-condominial.md#vídeo) |
+| [Consultório odontológico](consultorio-odontologico.md) | Reúne em um só lugar o atendimento, a agenda e a gestão do consultório | [Assistir](consultorio-odontologico.md#vídeo) |
 
 ![Indicadores do sistema de gestão condominial](telas/condominio-indicadores.png)
 
