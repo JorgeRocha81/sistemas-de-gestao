@@ -6,7 +6,7 @@ Transformo rotinas que dependem da memória das pessoas em processos claros, com
 | --- | --- | --- |
 | [Gestão condominial](gestao-condominial.md) | Mantém o prédio funcionando quando muda o síndico, falta o porteiro ou surge uma emergência | [Assistir](gestao-condominial.md#vídeo) |
 | [Consultório odontológico](consultorio-odontologico.md) | Reúne em um só lugar o atendimento, a agenda e a gestão do consultório | [Assistir](consultorio-odontologico.md#vídeo) |
-| [Convites e senhas](convites-e-senhas.md) | Libera o teste de um sistema com prazo, limite de pessoas e termos claros | |
+| [Convites e senhas](convites-e-senhas.md) | Mostra um sistema a quem interessa, com prazo, limite de pessoas e termos claros | [Assistir](convites-e-senhas.md#vídeo) |
 
 ![Indicadores do sistema de gestão condominial](telas/condominio-indicadores.png)
 
