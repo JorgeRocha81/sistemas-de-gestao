@@ -15,9 +15,7 @@ Uma plataforma que reúne rotinas, responsáveis, prazos e protocolos. Cada fun�
 ## Vídeo
 
 
-
-https://github.com/user-attachments/assets/f68b6cfd-15df-4074-86e8-550cd9aef2ff
-
+https://github.com/user-attachments/assets/a5c933ac-5867-48d7-be19-162ac1f4a975
 
 
 ## Continuidade do negócio
