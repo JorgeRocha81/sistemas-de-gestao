@@ -14,9 +14,11 @@ Um sistema que acompanha o paciente do primeiro contato ao retorno e dá ao dent
 
 ## Vídeo
 
-[![Assista ao vídeo do consultório odontológico](videos/odonto-capa.jpg)](videos/odonto.mp4)
 
-[Assistir ao vídeo](videos/odonto.mp4) (narrado, com legenda)
+
+https://github.com/user-attachments/assets/f153b3e3-022a-4e2c-9c0e-22c49793cf32
+
+
 
 ## Ganhos prováveis
 
