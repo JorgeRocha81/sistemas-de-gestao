@@ -15,9 +15,7 @@ Um sistema que acompanha o paciente do primeiro contato ao retorno e dá ao dent
 ## Vídeo
 
 
-
-https://github.com/user-attachments/assets/f153b3e3-022a-4e2c-9c0e-22c49793cf32
-
+https://github.com/user-attachments/assets/66b2eea5-a787-4897-ae9d-d08cf33d0b80
 
 
 ## Ganhos prováveis
