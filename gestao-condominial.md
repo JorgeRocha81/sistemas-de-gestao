@@ -14,9 +14,11 @@ Uma plataforma que reúne rotinas, responsáveis, prazos e protocolos. Cada fun�
 
 ## Vídeo
 
-[![Assista ao vídeo da gestão condominial](videos/condominio-capa.jpg)](videos/condominio.mp4)
 
-[Assistir ao vídeo](videos/condominio.mp4) (narrado, com legenda)
+
+https://github.com/user-attachments/assets/f68b6cfd-15df-4074-86e8-550cd9aef2ff
+
+
 
 ## Continuidade do negócio
 
